@@ -61,7 +61,7 @@ class MenuLainnyaWidget extends StatelessWidget {
             ),
           ),
            ListTile(
-            leading: SvgPicture.asset("assets/icons/gomed-background.svg"),
+            leading: SvgPicture.asset("assets/icons/gomed.svg"),
             title: Text(
               "GoMed",
               style: TextStyle(
